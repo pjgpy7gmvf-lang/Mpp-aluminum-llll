@@ -1,0 +1,6 @@
+{
+  "name": "ระบบเอกสารธุรกิจไทย",
+  "description": "ระบบสร้างและจัดการเอกสารธุรกิจไทย (ใบเสนอราคา, ใบแจ้งหนี้, ใบเสร็จรับเงิน) รองรับ Multi-user, คิดราคาตามพื้นที่ (ตร.ม.), พิมพ์/ส่งออก PDF และเชื่อมต่อ Google Sheets & Google Apps Script",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
